@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="student.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Student Management Dashboard</h1>
+
+    <!-- Student Form -->
+    <div class="form-box">
+
+        <h2>Add Student</h2>
+
+        <form id="studentForm">
+
+            <input type="number" id="regNo" placeholder="Register Number">
+
+            <input type="text" id="studentName" placeholder="Student Name">
+
+            <select id="department">
+                <option value="">Select Department</option>
+                <option value="CSE">CSE</option>
+                <option value="ECE">ECE</option>
+                <option value="EEE">EEE</option>
+                <option value="MECH">MECH</option>
+                <option value="CIVIL">CIVIL</option>
+            </select>
+
+            <input type="number" id="cgpa" placeholder="CGPA" step="0.1">
+
+            <select id="status">
+                <option value="">Select Status</option>
+                <option value="Placed">Placed</option>
+                <option value="Not Placed">Not Placed</option>
+            </select>
+
+            <button type="submit">Add Student</button>
+
+        </form>
+
+    </div>
+
+
+    <!-- Statistics -->
+    <div class="stats">
+
+        <div class="card">
+            <h3>Total Students</h3>
+            <p id="totalStudents">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Placed Students</h3>
+            <p id="placedStudents">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Not Placed</h3>
+            <p id="notPlacedStudents">0</p>
+        </div>
+
+    </div>
+
+
+    <!-- Student Table -->
+    <div class="table-box">
+
+        <h2>Student Table</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Register No</th>
+                    <th>Student Name</th>
+                    <th>Department</th>
+                    <th>CGPA</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentTable">
+
+                <tr>
+                    <td>101</td>
+                    <td>Arun</td>
+                    <td>CSE</td>
+                    <td>8.5</td>
+                    <td class="placed">Placed</td>
+                    <td>
+                        <button class="delete-btn"
+                                onclick="deleteStudent(this)">
+                            Delete
+                        </button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>102</td>
+                    <td>Priya</td>
+                    <td>ECE</td>
+                    <td>9.0</td>
+                    <td class="not-placed">Not Placed</td>
+                    <td>
+                        <button class="delete-btn"
+                                onclick="deleteStudent(this)">
+                            Delete
+                        </button>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="student.js"></script>
+
+</body>
+</html>
